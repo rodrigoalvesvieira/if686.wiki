@@ -6,7 +6,7 @@ This Wiki is meant to be _companion_ material for learning the course (and funct
 
 * Variables, functions, type inference and lists
 * Pattern matching
-* Tuples, more pattern matching, list compreehension
+* Tuples, more pattern matching, list comprehension
 * Polymorphism and Classes
 * Algebraic types
 * High order functions (`map`, `reduce`, `filter`)
