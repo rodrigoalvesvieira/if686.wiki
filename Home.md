@@ -2,7 +2,7 @@
 
 Here I put everything related the [Computational Languages Paradigms] course at [CIn/UFPE], given by [Prof. Fernando Castor], in the semester of 2015.1.
 
-This Wiki is meant to be _companion_ material for learning the course (and functional programming, Haskell and concurrent Java). You may learn even more reading the code and comments in the [commits].
+This Wiki is meant to be **_companion_** material for learning the course (and thus functional programming, Haskell and concurrent Java). You may learn even more by reading the code and comments in the [commits].
 
 * Variables, functions, type inference and lists
 * Pattern matching
