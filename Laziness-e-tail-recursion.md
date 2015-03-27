@@ -1,2 +1,1 @@
-# Laziness e tail recursion
-
+> [Wiki](Home) ▸ **Laziness e tail recursion**
