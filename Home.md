@@ -12,7 +12,7 @@ This Wiki is meant to be **_companion_** material for learning the course (and t
 * High order functions (`map`, `reduce`, `filter`)
 * Function composition and lambda notation
 * Partially applied functions and _currying_
-* Laziness e tail recursion
+* (Laziness e tail recursion)[https://github.com/rodrigoalvesvieira/if686/wiki/Laziness-e-tail-recursion]
 * Monads. A monady maybe.
 * Creating mutable-state programs using Monads
 
